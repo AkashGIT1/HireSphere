@@ -173,4 +173,4 @@ This project is open source. Add a license of your choice (e.g., MIT) by includi
 
 ## Author
 
-Built with care by the Hiresphere team.
+Built with care by the AKASH AND HEMISPHERE TEAM.
